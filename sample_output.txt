@@ -1,0 +1,24 @@
+=== Thông điệp Ban lãnh đạo ===
+Dưới đây là tóm tắt Báo cáo thường niên 2025 của FPT thành 6 gạch đầu dòng, tập trung đầy đủ vào các yêu cầu của bạn:
+
+*   **Kết quả tài chính ấn tượng năm 2025:** Doanh thu hợp nhất đạt 70.113 tỷ đồng (+11,6% YoY); Lợi nhuận trước thuế đạt 13.044 tỷ đồng (+17,8% YoY); Lợi nhuận sau thuế đạt 11.232 tỷ đồng (+19,1% YoY); EPS đạt 5.216 đồng (+21,5% YoY). Tốc độ tăng trưởng lợi nhuận cao hơn doanh thu nhờ tối ưu chi phí và nâng cao hiệu quả vận hành.
+*   **Mảng Dịch vụ CNTT (Động lực tăng trưởng chính):** 
+    *   *Thị trường nước ngoài:* Doanh thu đạt 35.382 tỷ đồng (+14,3%); doanh thu ký mới đạt hơn 1,5 tỷ USD (+23,2%). Dịch vụ chuyển đổi số chiếm 47,3% doanh thu mảng này.
+    *   *Thị trường trong nước:* Hệ sinh thái "Made by FPT" đạt 2,672 tỷ đồng (+19,1%), tích cực tham gia các dự án chuyển đổi số quốc gia và cơ sở dữ liệu lớn của chính phủ.
+*   **Các mảng kinh doanh nổi bật khác (Viễn thông, Giáo dục & Hạ tầng AI):** 
+    *   *Viễn thông:* Doanh thu 18.702 tỷ đồng, LNTT 4.167 tỷ đồng; đi vào vận hành Data Center 10.000m²; phần vốn nhà nước được chuyển giao về Bộ Công an.
+    *   *Giáo dục & Hạ tầng AI:* Mở rộng cơ sở đào tạo tại nhiều tỉnh thành, đưa AI vào giảng dạy ("lớp học đảo ngược"). Đã vận hành 2 AI Factory (Việt Nam & Nhật Bản) đạt ~70% công suất, xử lý hơn 1.100 tỷ token.
+*   **Rủi ro và thách thức ghi nhận:** Tăng trưởng kinh tế toàn cầu chậm lại; bất ổn địa chính trị, căng thẳng thương mại và chính sách thuế quan của Mỹ; chi phí vốn và chi phí vận hành duy trì ở mức cao buộc các doanh nghiệp toàn cầu phải thận trọng trong cắt giảm/đầu tư công nghệ.
+*   **Kế hoạch và Mục tiêu tăng trưởng năm 2026:** Đặt mục tiêu tăng trưởng doanh thu 15,8% và LNTT tăng 15,0% (riêng Khối Công nghệ đặt mục tiêu tăng 18,4% doanh thu và 24,4% lợi nhuận). Chuyển mình từ công ty cung cấp dịch vụ CNTT thành "doanh nghiệp sáng tạo công nghệ", làm chủ công nghệ lõi.
+*   **Định hướng và Trụ cột chiến lược tương lai:** Tập trung làm chủ các công nghệ chiến lược (AI, Quantum AI, Cybersecurity, UAV, Công nghệ đường sắt, Dữ liệu); thực thi 3 trụ cột *"AI-First"*, *"Mâm trên"* (săn tìm hợp đồng lớn quy mô trăm triệu đến tỷ USD), *"Hợp lực"* (hợp tác Big Tech); đồng thời áp dụng quản trị dựa trên dữ liệu và kỷ cương thực thi.
+
+=== Phân tích hoạt động kinh doanh ===
+Dưới góc nhìn của chuyên viên phân tích tài chính, dưới đây là tóm tắt 7 điểm chính từ đoạn báo cáo thường niên FPT (năm 2025):
+
+* **Dấu ấn Doanh thu & Tăng trưởng Vốn:** Mặc dù đoạn trích chưa cung cấp số liệu doanh thu/lợi nhuận chi tiết cho riêng năm 2025, FPT thể hiện đà tăng trưởng quy mô mạnh mẽ qua các mốc: vượt 1 tỷ USD doanh thu Dịch vụ CNTT thị trường nước ngoài, hợp đồng chuyển đổi số AI trị giá 256 triệu USD và vốn điều lệ liên tục mở rộng đạt hơn 14.813 tỷ VNĐ (tính đến tháng 5/2025).
+* **Cơ cấu mảng kinh doanh:** Tập đoàn vận hành theo mô hình gồm 8 công ty con trực tiếp và 2 công ty liên kết chính, chia làm 3 khối hoạt động cốt lõi: **Công nghệ** (FPT Software, FPT IS, FPT Smart Cloud, FPT Digital), **Viễn thông** (FPT Telecom, FPT Retail, FPT Online) và **Giáo dục & Đầu tư** (FPT Education, FPT Investment).
+* **Lĩnh vực cốt lõi mũi nhọn:** FPT tập trung nguồn lực vào 05 trụ cột công nghệ chiến lược gồm: Trí tuệ nhân tạo (AI), Chip bán dẫn (FPT Semiconductor), Công nghệ ô tô số (FPT Automotive), Chuyển đổi số và Chuyển đổi xanh.
+* **Định hướng công nghệ tương lai (2025):** Thành lập Ban Chỉ đạo Công nghệ chiến lược để thúc đẩy các mảng công nghệ tiên phong mới, bao gồm: Viện Quantum AI & Cybersecurity, FPT UAV (thiết bị bay không người lái), Công nghệ Đường sắt FPT, FPT Cybersecurity và DC5.
+* **Đầu tư hạ tầng & Năng lực R&D:** Đang đẩy mạnh quy mô hạ tầng kỹ thuật với việc khánh thành Trung tâm Dữ liệu Fornix HCM02 (3.600 tủ rack - quy mô lớn nhất Việt Nam), Trung tâm Dữ liệu FPT Nhật Bản, khai trương Trung tâm R&D 3.000 m² tại Đà Nẵng và hợp tác với NVIDIA xây dựng 2 nhà máy AI.
+* **Mở rộng thị trường quốc tế & M&A:** Triển vọng quốc tế tiếp tục nâng cao nhờ trở thành đối tác phát triển dịch vụ của NVIDIA, đẩy mạnh M&A tại Nhật Bản (thương vụ mua công ty NAC) và thâm nhập sâu vào chuỗi cung ứng công nghệ toàn cầu.
+* **Đánh giá rủi ro & Thách thức:** *Đoạn trích báo cáo chưa trình bày phần Quản trị rủi ro chi tiết*, tuy nhiên rủi ro tiềm ẩn xuất phát từ áp lực vốn đầu tư lớn cho R&D/hạ tầng AI/Data Center, rủi ro cạnh tranh nhân sự công nghệ chất lượng cao, cùng yêu cầu quản trị biến động địa chính trị/kinh tế tại các thị trường xuất khẩu CNTT lớn.
